@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "BQ40Z50RSMR-R2") (type "KiCad") (uri "${KIPRJMOD}/libraries/BQ40Z50RSMR_R2/BQ40Z50RSMR-R2.kicad_sym") (options "") (descr ""))
+)
